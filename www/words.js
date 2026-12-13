@@ -4,6 +4,7 @@
 // only ever uses kid-safe words).
 
 import { MORE_PROMPTS } from "./prompts-more.js";
+import { XMAS_ON, XMAS_ROOM, XMAS_PERSONA, XMAS_CREW } from "./xmas-room.js"; // temporary Christmas room
 
 const w = s => s.trim().split(/\s+/);
 const uniq = a => [...new Set(a)];
@@ -454,6 +455,7 @@ export const ROOMS = [
   }
 ];
 
+if (XMAS_ON) ROOMS.splice(1, 0, XMAS_ROOM); // xmas: second in the list, until 30 Dec
 // Add the 1.2 questions to each room (dropping any duplicates).
 for (const r of ROOMS) {
   const have = new Set(r.prompts.map(p => p.toLowerCase()));
@@ -595,6 +597,7 @@ const PERSONA = {
     "{C} {W} {N} [in|on|under] {N} !", "[you|I] {x?} {v} {C} ?", "{i} {C} [and|then] {i} {N} !", "you {a} {c} [and|but] I {v} {C} !",
     "you are {a} [and|but] your {c1} is {a} !", "{x} {C} {W} {N} !"] }
 };
+if (XMAS_ON) PERSONA.xmas = XMAS_PERSONA; // xmas
 
 // A crew of everyday first names for the computer players in each room.
 const CREW = {
@@ -607,6 +610,7 @@ const CREW = {
   food: w("Rosie Marco Tilly Bernard Poppy"), movies: w("Orson Greta Spike Nora Hugo"),
   pets: w("Bella Buddy Molly Toby Daisy"), music: w("Ziggy Stevie Billie Elton Dolly")
 };
+if (XMAS_ON) CREW.xmas = XMAS_CREW; // xmas
 const CREW_COLOURS = [7, 5, 2, 3, 8];
 export const botCrew = roomId => (CREW[roomOf(roomId).id] || CREW.classic).map((n, i) => ({ n, c: CREW_COLOURS[i % CREW_COLOURS.length] }));
 

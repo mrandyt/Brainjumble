@@ -1,3 +1,10 @@
+## Brain Jumble 1.10 — Merry Christmas! What's new
+
+- **Update needed: everyone should be on 1.10 to play the Christmas room together.** If you're on a previous version, download the latest build from this repo (github.com/mrandyt/Brainjumble) and install it over the old one.
+- **New Christmas room 🎄.** Santa, sprouts, sleigh bells and bad cracker jokes: its own questions, about 100 Christmas magnets, and AI players Holly, Noel, Nicholas, Carol and Robin.
+- **Festive look.** A pine garland with twinkling lights, falling snow, candy-cane cards, snow on the room tiles and a Santa hat on the logo.
+- **Just for the season.** The Christmas look and room switch themselves off after 30 December.
+
 ## Brain Jumble 1.9 — What's new
 
 - **Invite friends with a link.** Tap "Invite friends" in the lobby to share a link that drops them straight into your room, on a phone or a PC.
